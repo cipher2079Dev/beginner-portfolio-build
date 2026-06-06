@@ -1,0 +1,13 @@
+{
+  "folders": [
+    { "path": "." },
+    { "path": "blueprints/portfolio_backup_32526_reference" },
+    { "path": "build-from-scratch" },
+    { "path": "teaching" }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/node_modules": true
+    }
+  }
+}
